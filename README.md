@@ -93,13 +93,3 @@ automatically. (Headless Linux: `xvfb-run -a python -m unittest discover tests`.
 Useful command-line demos: `python -m core.lexer FILE`, `python -m core.parser FILE`,
 `python -m core.evaluator FILE`, `python -m core.grammar`.
 
-## Status
-
-- [x] Day 1: grammar, tokens, DFA design, FIRST/FOLLOW, structure (see `docs/`)
-- [x] Day 2: scanner
-- [x] Day 3: parser
-- [x] Day 4: evaluator and symbol table
-- [x] Day 5: Tkinter GUI
-- [x] Day 6-7: integration tests, report, user guide, viva questions, presentation outline
-- [x] Added after review: code generator + virtual machine (the compiler's last phase), Bytecode tab, Compile & Run button
-- [ ] Still yours: run `python main.py` on Windows, fill in the placeholders in `docs/project_report.md`
